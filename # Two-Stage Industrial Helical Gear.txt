@@ -1,0 +1,8 @@
+# Two-Stage Industrial Helical Gearbox Assembly
+
+Multi-part power transmission assembly covering gear ratio sizing, shaft/bearing tolerance stack-up, and structural FEA.
+
+## Deliverables
+- Assembly & neutral 3D files (`.SLDASM`, `.STEP`)
+- FEA stress and displacement plots (`.PNG`)
+- Bill of Materials (`.CSV`)

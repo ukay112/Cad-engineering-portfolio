@@ -1,0 +1,7 @@
+# Custom Stainless Steel Electronics Enclosure
+
+Sheet metal enclosure design with K-factor and bend allowance calculations, 1:1 flat-pattern `.DXF`, and bending schedule.
+
+## Deliverables
+- 3D model (`.STEP`) and flat pattern (`.DXF`)
+- Bending schedule (`.PDF`) and renders (`.PNG`)

@@ -1,0 +1,7 @@
+# ASME/ISO-Compliant 2D Manufacturing Drawing Package
+
+Multi-sheet 2D production drawings following ASME Y14.5 / ISO standards with GD&T, section views, surface finish callouts, and BOM tables.
+
+## Deliverables
+- Native drawings (`.DWG`)
+- Multi-sheet drawing package (`.PDF`)

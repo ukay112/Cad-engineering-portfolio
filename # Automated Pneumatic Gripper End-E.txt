@@ -1,0 +1,8 @@
+# Automated Pneumatic Gripper End-Effector
+
+Parametric 3D modeling, kinematic linkage assembly, interference analysis, and Design for Manufacturability (DFM) for a pneumatic robotic gripper.
+
+## Deliverables
+- Native CAD files (`.SLDPRT` / `.SLDASM`)
+- Neutral 3D exchange files (`.STEP`, `.STL`)
+- Isometric and exploded renders (`.PNG`)
